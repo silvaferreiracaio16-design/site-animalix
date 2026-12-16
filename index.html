@@ -111,6 +111,7 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 .box h3{display:flex;align-items:center;gap:10px}
 .box h3 svg{width:24px;height:24px;color:var(--brand)}
 .box p{color:var(--soft)}
+.box.sand{background:var(--sand)}
 .hours{list-style:none;padding:0;margin:0}
 .hours li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
 .hours li:last-child{border:0}
@@ -118,11 +119,11 @@ nav .btn{min-height:44px;padding:0 18px;font-size:15px}
 /* chamada final */
 .cta{background:var(--dark);color:#fff;padding:0}
 .cta .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:stretch}
-.cta .txt{padding:clamp(40px,6vw,80px) max(5vw,16px) clamp(40px,6vw,80px) 0}
+.cta .txt{padding:clamp(40px,6vw,80px) max(5vw,16px)}
 .cta p{color:#c9ccd1;font-size:18px}
 .cta img{width:100%;height:100%;object-fit:cover;min-height:280px}
 .cta-pad{padding-left:max(5vw,16px)}
-@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}.cta .txt{padding-right:max(5vw,16px)}.cta img{display:none}}
+@media(max-width:860px){.cta .wrap{grid-template-columns:minmax(0,1fr)}.cta .txt{padding-right:max(5vw,16px);padding-left:max(5vw,16px)}.cta img{display:none}}
 
 footer{background:var(--dark);color:#c9ccd1;padding:28px max(5vw,16px);font-size:14px;border-top:1px solid #2c3035}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
@@ -137,9 +138,9 @@ footer a{color:#fff}
 
 <!-- =========================================================
      COMO EDITAR
-     1. WhatsApp: troque 5513000000000 em TODOS os links
+     1. WhatsApp: troque 5513997991888 em TODOS os links
         (formato: 55 + DDD + número, só dígitos).
-     2. Endereço, horários e textos marcados como exemplo.
+     2. Textos e serviços ficam no fim do arquivo.
      3. Fotos: ficam na pasta img/. Troque por fotos da loja
         mantendo o mesmo nome do arquivo, ou mude o src.
      ========================================================= -->
@@ -160,7 +161,7 @@ footer a{color:#fff}
       <li><a href="#fotos">Fotos</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
-    <a class="btn main" href="https://wa.me/5513000000000" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>WhatsApp</a>
+    <a class="btn main" href="https://wa.me/5513997991888" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>WhatsApp</a>
   </nav>
 </header>
 
@@ -170,16 +171,16 @@ footer a{color:#fff}
   <div class="wrap">
     <div>
       <span class="kicker">Pet shop em Peruíbe</span>
-      <h1>Cuidado de verdade para o seu cão e o seu gato</h1>
-      <p class="lead">Banho e tosa com hora marcada, rações das melhores marcas e acessórios. Atendimento próximo, de quem conhece cada pet pelo nome.</p>
+      <h1>Cuidado de verdade para o seu pet</h1>
+      <p class="lead">Banho e tosa para cães com hora marcada, rações das melhores marcas e acessórios para cães e gatos. Atendimento próximo, de quem conhece cada pet pelo nome.</p>
       <div class="acts">
-        <a class="btn main" href="https://wa.me/5513000000000?text=Ol%C3%A1%21%20Quero%20agendar%20um%20banho%20para%20meu%20pet." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Agendar banho e tosa</a>
+        <a class="btn main" href="https://wa.me/5513997991888?text=Ol%C3%A1%21%20Quero%20agendar%20um%20banho%20para%20meu%20pet." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Agendar banho e tosa</a>
         <a class="btn line" href="#servicos">Ver serviços</a>
       </div>
       <div class="facts">
-        <span><b>Banho e tosa</b>com hora marcada</span>
+        <span><b>Banho e tosa</b>para cães</span>
         <span><b>Rações e acessórios</b>para cães e gatos</span>
-        <span><b>Centro de Peruíbe</b>endereço de exemplo</span>
+        <span><b>Centro de Peruíbe</b>no estacionamento do Extra</span>
       </div>
     </div>
     <div class="hero-img">
@@ -193,7 +194,7 @@ footer a{color:#fff}
   <div class="wrap">
     <span class="kicker">Serviços</span>
     <h2>Tudo o que seu pet precisa, num só lugar</h2>
-    <p class="intro">Ajuste a lista com os serviços reais da loja. Ela fica no fim do arquivo, fácil de editar.</p>
+    <p class="intro">Banho e tosa só para cães. Para os gatos, temos tudo em acessórios, areia e alimentação.</p>
     <div class="grid" id="servs"></div>
   </div>
 </section>
@@ -205,9 +206,9 @@ footer a{color:#fff}
       <span class="kicker">Como funciona</span>
       <h2>Agendar leva menos de um minuto</h2>
       <ol class="steps">
-        <li><div><b>Chame no WhatsApp</b><span>Conte o porte, a raça e o serviço que seu pet precisa.</span></div></li>
+        <li><div><b>Chame no WhatsApp</b><span>Conte o porte, a raça e o serviço que seu cão precisa.</span></div></li>
         <li><div><b>Escolha o horário</b><span>A gente confirma o melhor dia e hora para você.</span></div></li>
-        <li><div><b>Traga seu pet</b><span>Ou combine o leva e traz, se estiver disponível no seu bairro.</span></div></li>
+        <li><div><b>Traga seu cão</b><span>Estamos no centro, com estacionamento fácil no mercado Extra.</span></div></li>
         <li><div><b>Retire cheiroso e feliz</b><span>Avisamos assim que estiver pronto.</span></div></li>
       </ol>
     </div>
@@ -218,7 +219,7 @@ footer a{color:#fff}
   <div class="wrap">
     <span class="kicker">Nossos clientes</span>
     <h2>Quem passa por aqui sai feliz</h2>
-    <p class="intro">Troque estas fotos por fotos dos pets atendidos na loja (peça autorização aos tutores).</p>
+    <p class="intro">Acompanhe os pets que passam por aqui no nosso Instagram.</p>
     <div class="gal">
       <img src="img/g1.jpg" alt="Gato olhando para o céu" loading="lazy">
       <img src="img/g2.jpg" alt="Pug preto de blusa" loading="lazy">
@@ -233,25 +234,24 @@ footer a{color:#fff}
   <div class="wrap">
     <span class="kicker">Contato</span>
     <h2>Venha visitar a gente</h2>
-    <p class="intro">Endereço, telefone e horários abaixo são exemplos. Troque pelos dados reais antes de publicar.</p>
+    <p class="intro">Estamos dentro do estacionamento do mercado Extra, no centro de Peruíbe.</p>
     <div class="cards">
       <div class="box sand">
         <h3><svg><use href="#i-pin"/></svg>Endereço</h3>
-        <p>Rua Exemplo, 123, Centro<br>Peruíbe, SP</p>
-        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Animalix+Peru%C3%ADbe" target="_blank" rel="noopener">Abrir no mapa</a>
+        <p>Av. Padre Anchieta, 1340, loja 13<br>Dentro do estacionamento do mercado Extra<br>Centro, Peruíbe, SP</p>
+        <a class="btn line" href="https://www.google.com/maps/search/?api=1&query=Av.+Padre+Anchieta+1340+Peru%C3%ADbe+SP" target="_blank" rel="noopener">Abrir no mapa</a>
       </div>
       <div class="box sand">
         <h3><svg><use href="#i-clock"/></svg>Horários</h3>
         <ul class="hours">
-          <li><span>Segunda a sexta</span><b>8h às 18h</b></li>
-          <li><span>Sábado</span><b>8h às 14h</b></li>
+          <li><span>Segunda a sábado</span><b>8h às 18h30</b></li>
           <li><span>Domingo</span><b>Fechado</b></li>
         </ul>
       </div>
       <div class="box sand">
-        <h3><svg><use href="#i-zap"/></svg>WhatsApp</h3>
-        <p><b style="color:var(--ink)">(13) 00000-0000</b><br>Respondemos em horário comercial.</p>
-        <a class="btn main" href="https://wa.me/5513000000000" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Mandar mensagem</a>
+        <h3><svg><use href="#i-zap"/></svg>Telefones</h3>
+        <p><b style="color:var(--ink)">(13) 99799-1888</b><br><b style="color:var(--ink)">(13) 99704-0465</b><br><b style="color:var(--ink)">(13) 3453-4930</b> (fixo)</p>
+        <a class="btn main" href="https://wa.me/5513997991888" target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Mandar mensagem</a>
       </div>
     </div>
   </div>
@@ -262,7 +262,7 @@ footer a{color:#fff}
     <div class="txt cta-pad">
       <h2>Seu pet merece um dia de cuidado</h2>
       <p>Garanta o horário desta semana pelo WhatsApp.</p>
-      <a class="btn main" href="https://wa.me/5513000000000?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Agendar agora</a>
+      <a class="btn main" href="https://wa.me/5513997991888?text=Ol%C3%A1%21%20Quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener"><svg><use href="#i-zap"/></svg>Agendar agora</a>
     </div>
     <img src="img/cta.jpg" alt="Gato olhando para a câmera" loading="lazy">
   </div>
@@ -277,18 +277,18 @@ footer a{color:#fff}
   </div>
 </footer>
 
-<a class="float" href="https://wa.me/5513000000000" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-zap"/></svg></a>
+<a class="float" href="https://wa.me/5513997991888" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#i-zap"/></svg></a>
 
 <script>
 {
   /* SERVIÇOS: edite, remova ou adicione itens nesta lista */
   const servicos = [
-    {t:'Banho', d:'Shampoo adequado ao tipo de pelo, secagem, escovação e perfume.', img:'img/s1.jpg'},
-    {t:'Tosa', d:'Higiênica, na máquina ou na tesoura, do jeito que você pedir.', img:'img/s2.jpg'},
+    {t:'Banho para cães', d:'Shampoo adequado ao tipo de pelo, secagem, escovação e perfume.', img:'img/s1.jpg'},
+    {t:'Tosa para cães', d:'Higiênica, na máquina ou na tesoura, do jeito que você pedir.', img:'img/s2.jpg'},
     {t:'Rações e petiscos', d:'As principais marcas para cães e gatos, de filhote a idoso.', img:'img/s3.jpg'},
-    {t:'Acessórios', d:'Coleiras, guias, caminhas, brinquedos e comedouros.', img:'img/s4.jpg'},
-    {t:'Gatos', d:'Areia, arranhadores, sachês e tudo para o seu felino.', img:'img/s5.jpg'},
-    {t:'Leva e traz', d:'Buscamos e levamos seu pet em casa. Confirme os bairros atendidos.', img:'img/s6.jpg'}
+    {t:'Acessórios para cães', d:'Coleiras, guias, caminhas, brinquedos e comedouros.', img:'img/s4.jpg'},
+    {t:'Acessórios para gatos', d:'Areia, arranhadores, brinquedos, sachês e tudo para o seu felino.', img:'img/s5.jpg'},
+    {t:'Higiene e saúde', d:'Antipulgas, vermífugos, tapetes higiênicos e produtos de limpeza.', img:'img/s6.jpg'}
   ];
   const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   document.getElementById('servs').innerHTML = servicos.map(s =>
